@@ -1,0 +1,53 @@
+<div align="center">
+
+# 🎙️ Naman
+
+**A voice assistant for Windows and Telegram that also runs a job-search agent team**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper" /> <img src="https://img.shields.io/badge/MCP-0B1628?style=for-the-badge" alt="MCP" /> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+
+<img src="media/naman-teaser.gif" width="100%" alt="Naman in 15 seconds: it finds jobs, scores them, writes the email and checks every claim" />
+
+▶️ **[Watch the full launch video (MP4)](media/naman-launch.mp4)**
+
+</div>
+
+> 🔒 **The source code is private.** This page shows what Naman does and how it is built. I'm happy to walk through the code or give a live demo: [sharman48520@gmail.com](mailto:sharman48520@gmail.com).
+
+## ✨ What it does
+
+**🗣️ A voice assistant for your laptop**
+- Say the wake word: it opens apps, controls the laptop, sets reminders and tracks tasks
+- Works from your phone through Telegram
+- A LangGraph agent with memory; anything risky waits for your approval first
+
+**💼 A job-search team that works while you do**
+- Finds openings on LinkedIn, Internshala, Unstop, Shine, remote job boards and company careers pages
+- Scores each job against your profile and filters out scams and roles that don't fit
+- Writes each application email from your own verified facts, then checks every claim before it is sent
+- Sends at a steady pace from your Gmail, fills clean careers forms, and reads the replies
+- Turns interviews and requests in your inbox into tasks for you
+
+## 🏗️ How it's built
+
+<img src="media/architecture.svg" width="100%" alt="Naman's agents: sources feed Sourcing, then Matching, which routes jobs to Drafts, Careers forms or the Jobs page; a Supervisor watches every agent" />
+
+- **Agents in parallel:** sourcing, matching, drafting, sending, careers forms, inbox and a supervisor, each in its own thread with work queues
+- **Free tiers only:** Groq and Gemini models with a shared daily AI budget and automatic fallback between models
+- **Safety first:** a kill switch, a bounce-rate pause, a daily send cap and fixed sending hours; nothing risky happens without approval
+- **Control center:** a local web panel for jobs, emails, mailbox, pipeline, tasks and agent health
+
+## 📸 Screens
+
+<sub>Screens use sample data.</sub>
+
+<table>
+<tr><td width="50%" align="center"><img src="media/screens/naman_01-intro.png" width="100%" alt="Intro" /><br/><sub>Intro</sub></td><td width="50%" align="center"><img src="media/screens/naman_02-voice.png" width="100%" alt="Voice control" /><br/><sub>Voice control</sub></td></tr>
+<tr><td width="50%" align="center"><img src="media/screens/naman_03-job-search.png" width="100%" alt="Finds and scores jobs" /><br/><sub>Finds and scores jobs</sub></td><td width="50%" align="center"><img src="media/screens/naman_04-outreach-draft.png" width="100%" alt="Writes the email" /><br/><sub>Writes the email</sub></td></tr>
+<tr><td width="50%" align="center"><img src="media/screens/naman_05-claim-check.png" width="100%" alt="Checks every claim" /><br/><sub>Checks every claim</sub></td><td width="50%" align="center"><img src="media/screens/naman_06-telegram.png" width="100%" alt="Works from your phone" /><br/><sub>Works from your phone</sub></td></tr>
+<tr><td width="50%" align="center"><img src="media/screens/naman_07-control-center.png" width="100%" alt="Control center" /><br/><sub>Control center</sub></td></tr>
+</table>
+
+---
+
+<div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
