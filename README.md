@@ -6,13 +6,15 @@
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper" /> <img src="https://img.shields.io/badge/MCP-0B1628?style=for-the-badge" alt="MCP" /> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 
+<img src="https://img.shields.io/badge/%F0%9F%94%92_Code-Available_on_request-F43F5E?style=for-the-badge" alt="Code available on request" />
+
 <img src="media/naman-teaser.gif" width="100%" alt="Naman in 15 seconds: it finds jobs, scores them, writes the email and checks every claim" />
 
 ▶️ **[Watch the full launch video (MP4)](media/naman-launch.mp4)**
 
 </div>
 
-> 🔒 **The source code is private.** This page shows what Naman does and how it is built. I'm happy to walk through the code or give a live demo: [sharman48520@gmail.com](mailto:sharman48520@gmail.com).
+> 🔒 **Code available on request.** The source is private; this page shows what Naman does and how it is built. Email [sharman48520@gmail.com](mailto:sharman48520@gmail.com) for a code walkthrough or a live demo.
 
 ## Problem statement
 
