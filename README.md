@@ -14,6 +14,12 @@
 
 > 🔒 **The source code is private.** This page shows what Naman does and how it is built. I'm happy to walk through the code or give a live demo: [sharman48520@gmail.com](mailto:sharman48520@gmail.com).
 
+## Problem statement
+
+Job hunting as a student means searching many sites every day, writing a fresh email for each role and
+tracking replies, while also studying and working. At the same time, controlling a laptop by voice in
+Hinglish is still clumsy.
+
 ## ✨ What it does
 
 **🗣️ A voice assistant for your laptop**
@@ -48,6 +54,39 @@
 <tr><td width="50%" align="center"><img src="media/screens/naman_07-control-center.png" width="100%" alt="Control center" /><br/><sub>Control center</sub></td></tr>
 </table>
 
+## Features
+
+- Wake-word voice control of Windows: open apps, control the laptop, reminders and tasks.
+- Telegram control from the phone.
+- Job search across LinkedIn, Internshala, Unstop, Shine, remote boards and careers pages.
+- Job scoring against my profile, with scam and poor-fit filtering.
+- Application emails written only from verified facts, with every claim checked before sending.
+- Paced sending from Gmail, careers-form filling and reply reading.
+- Interviews and requests in the inbox turned into tasks.
+
+## Architecture
+
+![Naman architecture](media/architecture.svg)
+
+Sourcing, matching, drafting, sending, careers forms, inbox and a supervisor run as parallel agents with work
+queues, under a shared daily AI budget and a kill switch.
+
+## Tech stack
+
+Python, LangGraph, Groq, Gemini, Whisper, MCP, Gmail API, Telegram Bot API, SQLite.
+
+## Results
+
+The launch video and screens above show the full flow end to end on sample data.
+
+## Limitations and future work
+
+- Windows only for the voice assistant.
+- Source code is private; a code walkthrough or live demo is available on request.
+
+
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
