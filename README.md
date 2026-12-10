@@ -78,6 +78,7 @@ Hinglish is still clumsy.
 - Application emails written only from verified facts, with every claim checked before sending.
 - Paced sending from Gmail, careers-form filling and reply reading.
 - Interviews and requests in the inbox turned into tasks.
+- Browser agent (v0.14): applies by itself on 12 job boards, company career pages and Google Forms, with a supervisor agent that checks every application first.
 
 ## Architecture
 
@@ -93,6 +94,8 @@ Python, LangGraph, Groq, Gemini, Whisper, MCP, Gmail API, Telegram Bot API, SQLi
 ## Results
 
 The launch video and screens above show the full flow end to end on sample data.
+
+In the week to 10 Dec 2026, Naman sent 74 applications and got 15 replies from people and 8 interviews and offers.
 
 ## Limitations and future work
 
