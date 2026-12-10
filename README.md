@@ -10,11 +10,24 @@
 
 <img src="media/naman-teaser.gif" width="100%" alt="Naman in 15 seconds: it finds jobs, scores them, writes the email and checks every claim" />
 
-▶️ **[Watch the full launch video (MP4)](media/naman-launch.mp4)**
+▶️ **[Watch the v0.14 update (MP4, 76 s)](media/naman-v0.14.mp4)** · [First launch video](media/naman-launch.mp4)
 
 </div>
 
 > 🔒 **Code available on request.** The source is private; this page shows what Naman does and how it is built. Email [sharman48520@gmail.com](mailto:sharman48520@gmail.com) for a code walkthrough or a live demo.
+
+## 🆕 New in v0.14 (10 Dec 2026): it applies for you
+
+<a href="media/naman-v0.14.mp4"><img src="media/naman-v0.14-thumb.jpg" width="100%" alt="Naman v0.14 update video" /></a>
+
+- **Applies by itself** on Internshala, Naukri, Indeed, Unstop, Shine, Wellfound and six more boards, on company career pages and on Google Forms linked in posts. It fills the form, uploads the résumé, presses Submit and keeps a screenshot as proof.
+- **Moves like a person:** its own cursor moves on a curve, types letter by letter and clicks, in Chrome, while you keep working.
+- **A supervisor agent checks every application first:** a wrong role, a date that has passed, an unpaid internship or a company it already applied to is stopped.
+- **Learns what gets answers:** sites that reply go first; it finds freshly funded startups and sends a weekly skill-gap report.
+- **Your verified résumé first;** a tailored copy only below a 50% match, from your facts only, with a one-page cover letter.
+- **New control center:** live status, charts, a Ctrl+K command bar and in-app notifications. Telegram is now optional.
+
+**The week to 10 Dec 2026:** 74 applications, 15 replies from people, 8 interviews and offers.
 
 ## Problem statement
 
@@ -33,7 +46,7 @@ Hinglish is still clumsy.
 - Finds openings on LinkedIn, Internshala, Unstop, Shine, remote job boards and company careers pages
 - Scores each job against your profile and filters out scams and roles that don't fit
 - Writes each application email from your own verified facts, then checks every claim before it is sent
-- Sends at a steady pace from your Gmail, fills clean careers forms, and reads the replies
+- Sends at a steady pace from your Gmail, applies on job boards and careers forms by itself, and reads the replies
 - Turns interviews and requests in your inbox into tasks for you
 
 ## 🏗️ How it's built
