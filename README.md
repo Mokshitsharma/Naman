@@ -14,6 +14,14 @@
 
 </div>
 
+<!-- headline -->
+- **1,004** application emails sent in 11 weeks, with replies from about **40** people and companies
+- Bounce rate cut from **9.5% to 4.9%**
+- **1,650** automated tests pass
+
+[**Watch the demo (76 s)**](media/naman-v0.14.mp4) · [**Ask for a walkthrough**](mailto:sharman48520@gmail.com) · [**Research notes**](docs/RESEARCH_NOTES.md)
+<!-- /headline -->
+
 > 🔒 **Code available on request.** The source is private; this page shows what Naman does and how it is built. Email [sharman48520@gmail.com](mailto:sharman48520@gmail.com) for a code walkthrough or a live demo.
 
 ## 🆕 New in v0.14 (10 Dec 2026): it applies for you
@@ -96,12 +104,6 @@ Python, LangGraph, Groq, Gemini, Whisper, MCP, Gmail API, Telegram Bot API, SQLi
 The launch video and screens above show the full flow end to end on sample data.
 
 In the week to 10 Dec 2026, Naman sent 74 applications and got 15 replies from people and 8 interviews and offers.
-
-## Limitations and future work
-
-- Windows only for the voice assistant.
-- Source code is private; a code walkthrough or live demo is available on request.
-
 
 ---
 
