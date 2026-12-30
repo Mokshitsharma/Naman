@@ -17,7 +17,7 @@
 <!-- headline -->
 - **1,004** application emails sent in 11 weeks, with replies from about **40** people and companies
 - Bounce rate cut from **9.5% to 4.9%**
-- **1,650** automated tests pass
+- **1,796** automated tests pass
 
 [**Watch the demo (76 s)**](media/naman-v0.14.mp4) · [**Ask for a walkthrough**](mailto:sharman48520@gmail.com) · [**Research notes**](docs/RESEARCH_NOTES.md)
 <!-- /headline -->
@@ -35,7 +35,7 @@
 - **Your verified résumé first;** a tailored copy only below a 50% match, from your facts only, with a one-page cover letter.
 - **New control center:** live status, charts, a Ctrl+K command bar and in-app notifications. Telegram is now optional.
 
-**The week to 10 Dec 2026:** 74 applications, 15 replies from people, 8 interviews and offers.
+**The week to 10 Dec 2026:** 74 applications and 15 replies from people.
 
 ## Problem statement
 
@@ -103,7 +103,7 @@ Python, LangGraph, Groq, Gemini, Whisper, MCP, Gmail API, Telegram Bot API, SQLi
 
 The launch video and screens above show the full flow end to end on sample data.
 
-In the week to 10 Dec 2026, Naman sent 74 applications and got 15 replies from people and 8 interviews and offers.
+In the week to 10 Dec 2026, Naman sent 74 applications and got 15 replies from people.
 
 ---
 
